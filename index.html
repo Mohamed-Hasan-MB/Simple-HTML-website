@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TechVerse</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f6f9;
+      color:#333;
+    }
+
+    header{
+      background:#0f172a;
+      color:white;
+      padding:20px 50px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    header h1{
+      font-size:32px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:20px;
+      font-size:16px;
+    }
+
+    .hero{
+      background:linear-gradient(to right,#2563eb,#1e40af);
+      color:white;
+      text-align:center;
+      padding:80px 20px;
+    }
+
+    .hero h2{
+      font-size:42px;
+      margin-bottom:15px;
+    }
+
+    .hero p{
+      font-size:18px;
+      width:60%;
+      margin:auto;
+      line-height:1.6;
+    }
+
+    .hero button{
+      margin-top:25px;
+      padding:12px 25px;
+      border:none;
+      background:white;
+      color:#2563eb;
+      font-size:16px;
+      border-radius:5px;
+      cursor:pointer;
+      font-weight:bold;
+    }
+
+    .services{
+      padding:50px;
+      text-align:center;
+    }
+
+    .services h2{
+      margin-bottom:40px;
+      font-size:35px;
+    }
+
+    .service-box{
+      display:flex;
+      gap:20px;
+      justify-content:center;
+      flex-wrap:wrap;
+    }
+
+    .card{
+      background:white;
+      width:300px;
+      padding:25px;
+      border-radius:10px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    .card h3{
+      margin-bottom:15px;
+      color:#2563eb;
+    }
+
+    .about{
+      padding:60px 50px;
+      background:white;
+      line-height:1.8;
+    }
+
+    .about h2{
+      margin-bottom:20px;
+      font-size:35px;
+    }
+
+    footer{
+      background:#0f172a;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    .dark-mode{
+      background:#121212;
+      color:white;
+    }
+
+    .dark-mode .card,
+    .dark-mode .about{
+      background:#1e1e1e;
+      color:white;
+    }
+
+    .dark-mode footer,
+    .dark-mode header{
+      background:black;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>TechVerse</h1>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Services</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Build Modern Websites with Ease</h2>
+
+    <p>
+      TechVerse helps students and developers learn web development,
+      create responsive projects, and improve frontend skills using
+      HTML, CSS, JavaScript, and React.
+    </p>
+
+    <button onclick="showMessage()">
+      Get Started
+    </button>
+  </section>
+
+  <section class="services">
+
+    <h2>Our Services</h2>
+
+    <div class="service-box">
+
+      <div class="card">
+        <h3>Web Development</h3>
+
+        <p>
+          Learn how to build responsive and interactive websites
+          using modern frontend technologies.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>JavaScript Projects</h3>
+
+        <p>
+          Practice real-world mini projects to strengthen your
+          DOM manipulation and logic-building skills.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>React Applications</h3>
+
+        <p>
+          Create reusable components and dynamic interfaces
+          with React and modern UI design principles.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="about">
+
+    <h2>About TechVerse</h2>
+
+    <p>
+      TechVerse is a learning-focused platform designed for beginners
+      who want to improve their frontend development skills through
+      practical projects and interactive learning. The platform
+      focuses on building strong fundamentals in HTML, CSS,
+      JavaScript, and React while encouraging hands-on practice.
+    </p>
+
+    <br>
+
+    <button onclick="toggleTheme()">
+      Toggle Dark Mode
+    </button>
+
+  </section>
+
+  <footer>
+    <p>© 2026 TechVerse | All Rights Reserved</p>
+  </footer>
+
+  <script>
+
+    function showMessage(){
+      alert("Welcome to TechVerse! Start learning today.");
+    }
+
+    function toggleTheme(){
+      document.body.classList.toggle("dark-mode");
+    }
+
+  </script>
+
+</body>
+</html>
